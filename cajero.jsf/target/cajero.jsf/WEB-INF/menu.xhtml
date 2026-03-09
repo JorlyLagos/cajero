@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<f:view contentType="text/html;charset=UTF-8" encoding="UTF-8">
+    <h:head>
+        <title>Menú Principal</title>
+    </h:head>
+
+    <h:body>
+        <h2>MENÚ PRINCIPAL</h2>
+
+        <h:form>
+            <h:commandButton value="Retiro" action="retiro.xhtml?faces-redirect=true"/><br/><br/>
+            <h:commandButton value="Depósito" action="deposito.xhtml?faces-redirect=true"/><br/><br/>
+            <h:commandButton value="Consulta" action="saldo.xhtml?faces-redirect=true"/><br/><br/>
+            <h:commandButton value="Atrás" action="index.xhtml?faces-redirect=true"/>
+        </h:form>
+    </h:body>
+</f:view>
+</html>

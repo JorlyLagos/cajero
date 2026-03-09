@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<h:head>
+	<title>Deposito</title>
+	<link rel="stylesheet" type="text/css" href="resources/css/estilos.css" />
+</h:head>
+
+<h:body>
+
+	<div class="contenedor">
+		<!-- Botón atrás arriba -->
+		<h:form>
+			<h:commandButton value="←" action="menu.xhtml?faces-redirect=true"
+				styleClass="boton-atras" />
+		</h:form>
+
+		<h2 class="titulo">DEPOSITO</h2>
+
+		<p>
+			DepOsito para el usuario: <strong>#{loginBean.usuarioActual.user}</strong>
+		</p>
+
+		<p>
+			Saldo actual: <strong>L. #{loginBean.usuarioActual.saldo}</strong>
+		</p>
+
+		<h:form>
+
+			<h:outputLabel value="Monto a depositar" />
+			<br />
+			<h:inputText value="#{loginBean.monto}" />
+			<br />
+
+			<h:commandButton value="Depositar" action="#{loginBean.depositar}"
+				styleClass="boton" />
+
+			<h:outputText value="#{loginBean.mensajeOperacion}"
+				styleClass="mensaje" />
+
+		</h:form>
+
+	</div>
+
+</h:body>
+</html>

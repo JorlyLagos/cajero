@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:h="http://xmlns.jcp.org/jsf/html"
+	xmlns:f="http://xmlns.jcp.org/jsf/core"
+	xmlns:ui="http://xmlns.jcp.org/jsf/facelets">
+<f:view contentType="text/html;charset=UTF-8" encoding="UTF-8">
+	<h:head>
+		<h:outputStylesheet library="css" name="estilos.css" />
+		<title>Inicio</title>
+	</h:head>
+	<h:body>
+
+		<div class="contenedor">
+
+			<img src="resources/img/" class="logo" />
+
+			<h2 class="titulo">CAJERO AUTOMATICO</h2>
+
+			<p>Bienvenido al sistema. Ingrese sus datos.</p>
+
+			<h:form>
+
+				<h:outputLabel value="Usuario" />
+				<br />
+				<h:inputText value="#{loginBean.user}" />
+				<br />
+				<br />
+
+				<h:outputLabel value="PIN" />
+				<br />
+				<h:inputSecret value="#{loginBean.pin}">
+					<f:passThroughAttribute name="placeholder" value="PIN de 4 dígitos" />
+				</h:inputSecret>
+				<br />
+
+				<h:commandButton value="Continuar" action="#{loginBean.validar}"
+					styleClass="boton" />
+
+				<br />
+				<br />
+				<h:outputText value="#{loginBean.mensaje}" style="color:red" />
+
+			</h:form>
+		</div>
+	</h:body>
+</f:view>
+</html>
